@@ -1,0 +1,12 @@
+# Automatically detect text files and normalize them to LF on commit
+* text=auto eol=lf
+
+# Force Windows-specific files to use CRLF on checkout
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+
+# Ensure binary files are not modified
+*.png binary
+*.jpg binary
+*.jar binary
